@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4954](https://img.shields.io/badge/unsolved--science-PR%20%234954-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4954)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) unconditional proof — including the full equality characterization — of the **Upper Bound of Conjecture 14** from Dragoš Cvetković, Peter Rowlinson, and Slobodan K. Simić, *"Eigenvalue bounds for the signless Laplacian"*, *Publications de l'Institut Mathématique (Beograd)* **81(95)** (2007), pp. 11–27:
 
